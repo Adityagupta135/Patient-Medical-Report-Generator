@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard</title>
+    <link rel="stylesheet" href="doc_dash.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Doctor's Sidebar -->
+        <aside class="sidebar">
+            <div class="doctor-profile">
+                <img src="doctor.jpg" alt="Doctor Photo" class="doctor-photo">
+              <p> <strong>Doctor Name:</strong> <span id="doctorName"></span></p> 
+                <p>Specialization: General Medicine</p>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </aside>
+
+        <!-- Doctor's Main Content -->
+        <main class="main-content">
+            <header>
+                <h1>Patient Appointment Details</h1>
+            </header>
+
+            <!-- Patient Information -->
+            <section class="patient-info">
+                <h3>Patient Information</h3>
+                <p><strong>Name:</strong> <span id="patientName"></span></p>
+                <p><strong>Email:</strong> <span id="patientEmail"></span></p>
+                <p><strong>Phone:</strong> <span id="patientPhone"></span></p>
+                <p><strong>Age:</strong> <span id="patientAge"></span></p>
+                <p><strong>Gender:</strong> <span id="patientGender"></span></p>
+            </section>
+
+            <!-- Appointment and Disease Details -->
+            <section class="appointment-details">
+                <h3>Appointment Details</h3>
+                <p><strong>Disease:</strong> <span id="disease"></span></p>
+                <p><strong>Appointment Time:</strong> <span id="appointmentTime"></span></p>
+            </section>
+
+            <!-- Prescription -->
+            <section class="prescription-section">
+                <h3>Prescription</h3>
+                <textarea id="prescriptionInput" placeholder="Write prescription here..."></textarea>
+                <button id="generatePrescription" class="btn">Generate Prescription</button>
+            </section>
+
+            <!-- Bill Generation -->
+            <section class="bill-section">
+                <h3>Generate Bill</h3>
+                <p><strong>Bill Amount: </strong><span id="billAmount">0</span> Rs</p>
+                <button id="generateBill" class="btn">Generate Bill</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="doc_dash.js"></script>
+</body>
+</html>

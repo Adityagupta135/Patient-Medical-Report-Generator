@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard</title>
+    <link rel="stylesheet" href="Patbill.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Patient Details</h1>
+        </div>
+
+        <div class="patient-info">
+            <h2>Appointment Information</h2>
+            <p><strong>Appointment Time:</strong> <span id="appointmentTime">Loading...</span></p>
+            <p><strong>Doctor's Name:</strong> <span id="doctorName">Loading...</span></p>
+        </div>
+
+        <div class="prescription-info">
+            <h2>Prescription</h2>
+            <p><strong>Prescription:</strong></p>
+            <p id="prescription">Loading...</p>
+        </div>
+
+        <div class="bill-info">
+            <h2>Bill Details</h2>
+            <p><strong>Total Bill Amount:</strong> Rs. <span id="billAmount">Loading...</span></p>
+        </div>
+
+        <button id="backBtn">Back to Dashboard</button>
+        <button ><a id="GoAhead" href="report.html">Go Ahead</a></button>
+    </div>
+
+    <script src="Patbill.js"></script>
+</body>
+</html>

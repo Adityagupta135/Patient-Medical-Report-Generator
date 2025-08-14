@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Medical Report Generator</title>
+    <link rel="stylesheet" href="report.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="chat-container">
+        <h2>🩺 AI-Powered Medical Report Generator</h2>
+        <div id="chatbox">
+            <div id="messages"></div>
+            <input type="text" id="userInput" placeholder="Enter symptoms (e.g., fever, headache)" />
+            <button onclick="generateReport()">Generate Report</button>
+        </div>
+        <div id="reportSection">
+            <h3>📝 Generated Medical Report</h3>
+            <pre id="reportContent"></pre>
+            <button onclick="downloadPDF()">Download PDF</button>
+        </div>
+    </div>
+    <script src="report.js"></script>
+</body>
+</html>
